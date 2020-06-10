@@ -14,7 +14,7 @@ Las pequeñas y medianas empresas han tenido problemas con la toma de pedidos a 
 
 ## Visión del producto
 ### Definición
-Es un servicio para las pequeñas y medianas empresas que tienen dificultad en el proceso de hacer domicilios, ya que se enredan con las llamadas, pedidos y/o direcciones, se llama (nombre del servicio) y es una plataforma web que le permitirá a la empresa organizar y recibir pedidos de domicilios a diferencia de recibir incontables llamadas y cometer errores en el proceso de atender el cliente vía telefónica, así nuestro producto le facilitará el proceso de venta vía domicilio.
+Es un servicio para las pequeñas y medianas empresas que tienen dificultad en el proceso de hacer domicilios, ya que se enredan con las llamadas, pedidos y/o direcciones, se llama "Recapito" y es una plataforma web que le permitirá a la empresa organizar y recibir pedidos de domicilios a diferencia de recibir incontables llamadas y cometer errores en el proceso de atender el cliente vía telefónica, así nuestro producto le facilitará el proceso de venta vía domicilio.
 ### Tabla de Visión
 ![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/Tabla%20de%20Vision.png)
 
