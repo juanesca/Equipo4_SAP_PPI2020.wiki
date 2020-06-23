@@ -1,4 +1,11 @@
 # Recapito
+### Resumen
+Elaborar una plataforma de domicilios que ayude a medianas empresas
+# Autores
+-Juan Esteban Cárdenas Vasquez
+-Maria Isabel Moncada Parra
+-Silvana valencia Serna
+-Daniel humberto molina
 
 ## Diagrama de Espina de Pescado
 ![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/Espina%20de%20pescado.png)
