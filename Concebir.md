@@ -19,6 +19,7 @@ Es un servicio para las pequeñas y medianas empresas que tienen dificultad en e
 ![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/Tabla%20de%20Vision.png)
 
 ## Validación de Usuarios
+![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/Validaciones_C1.png)
 
 ## Autores
 Juan Esteban Cardenas Vasquez
