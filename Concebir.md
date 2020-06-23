@@ -22,7 +22,8 @@ Es un servicio para las pequeñas y medianas empresas que tienen dificultad en e
 ![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/Validaciones_C1.png)
 
 ## Autores
-*Juan Esteban Cardenas Vasquez
-Maria Isabel Moncada Parra
-Maria Silvana Valencia Serna
-Daniel Correa Molina
+
+* Juan Esteban Cardenas Vasquez
+* Maria Isabel Moncada Parra
+* Maria Silvana Valencia Serna
+* Daniel Correa Molina
