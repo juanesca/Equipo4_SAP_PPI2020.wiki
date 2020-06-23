@@ -21,9 +21,25 @@ Es un servicio para las pequeñas y medianas empresas que tienen dificultad en e
 ## Validación de Usuarios
 ![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/Validaciones_C1.png)
 
-## Autores
-
-* Juan Esteban Cardenas Vasquez
-* Maria Isabel Moncada Parra
-* Maria Silvana Valencia Serna
-* Daniel Correa Molina
+<table>
+  <tr>
+    <th>Hoy</th>
+    <th>Mañana</th>
+    <th>Viernes</th>
+  </tr>
+  <tr>
+    <td>Soleado</td>
+    <td>Mayormente soleado</td>
+    <td>Parcialmente nublado</td>
+  </tr>
+  <tr>
+    <td>19°C</td>
+    <td>17°C</td>
+    <td>12°C</td>
+  </tr>
+  <tr>
+    <td>E 13 km/h</td>
+    <td>E 11 km/h</td>
+    <td>S 16 km/h</td>
+  </tr>
+</table>
