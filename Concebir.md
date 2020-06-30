@@ -40,7 +40,9 @@ Las pequeñas y medianas empresas han tenido problemas con la toma de pedidos a 
   <td>Es una excelente idea, ya que nos puede facilitar el mejoramiento de nuestras ventas.</td>
   <td>Habitantes del corregimiento de San Antonio de Prado</td>
   <td>
+
 ![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/Sandra%20lopez.jpg)
+
 </td>
 </tr>
  <tr>
@@ -49,7 +51,9 @@ Las pequeñas y medianas empresas han tenido problemas con la toma de pedidos a 
   <td>Es una buena manera de que nuestros clientes puedan recibir los productos sin necesidad de salir de sus casas.</td>
   <td>Habitantes del corregimiento de San Antonio de Prado</td>
   <td>
+
 ![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/liliana%20betancur.jpg)
+
 </td>
 </tr>
  <tr>
@@ -58,7 +62,9 @@ Las pequeñas y medianas empresas han tenido problemas con la toma de pedidos a 
   <td>Es una buena idea, ya que por medio de esta se puede incrementar el empleo a domiciliarios.</td>
   <td>Habitantes del corregimiento de San Antonio de Prado</td>
   <td>
+
 ![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/juan%20atehortua.jpg)
+
 </td>
 </tr>
  <tr>
@@ -78,7 +84,9 @@ Las pequeñas y medianas empresas han tenido problemas con la toma de pedidos a 
   <td>Es una gran idea ya que nuestros clientes no tendran que desplazarse a algun establecimiento, sino que lo puede pedir al lugar que se encuentre.</td>
   <td>Habitantes del corregimiento de San Antonio de Prado</td>
   <td>
+
 ![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/luis%20c%20arango.jpg)
+
 </td>
 </tr>
 
