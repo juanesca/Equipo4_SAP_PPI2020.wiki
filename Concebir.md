@@ -15,7 +15,7 @@ Las pequeñas y medianas empresas han tenido problemas con la toma de pedidos a 
 
 ## Identificación de los Interesados
 ### Diagrama de Interesados
-![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/Diagrama%20de%20interesados.png)
+![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/Diagrama%20interesados.png)
 ### Tabla de Interesados
 ![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/Tabla%20de%20los%20interesados.png)
 
