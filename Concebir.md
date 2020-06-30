@@ -6,6 +6,8 @@ Es un servicio para las pequeñas y medianas empresas que tienen dificultad en e
 * Maria Isabel Moncada Parra
 * Silvana Valencia Serna
 * Daniel Humberto Molina
+* Samuel Estrada Estrada
+
 
 ## Diagrama de Espina de Pescado
 ![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/Espina%20de%20pescado.png)
