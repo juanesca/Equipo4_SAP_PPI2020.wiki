@@ -8,3 +8,4 @@ Es un servicio para las pequeñas y medianas empresas que tienen dificultad en e
 * Maria Isabel Moncada Parra
 * Maria Silvana Valencia Serna
 * Daniel Correa Molina
+* Samuel Estrada Estrada
