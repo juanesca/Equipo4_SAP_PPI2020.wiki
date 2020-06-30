@@ -25,7 +25,7 @@ Las pequeñas y medianas empresas han tenido problemas con la toma de pedidos a 
 ![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/Tabla%20de%20Vision.png)
 
 ## Validación de Usuarios
-![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/Validaciones_C1.png)
+![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/Validaciones.png)
 
 
 <table>
