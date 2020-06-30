@@ -67,7 +67,9 @@ Las pequeñas y medianas empresas han tenido problemas con la toma de pedidos a 
   <td>Es un buen proyecto, ya que por medio este se evita que la gente salga y se contagie.</td>
   <td>Habitantes del corregimiento de San Antonio de Prado</td>
   <td>
+
 ![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/jenifer%20ortiz.jpg)
+
 </td>
 </tr>
  <tr>
