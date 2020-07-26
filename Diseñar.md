@@ -14,7 +14,7 @@
   <th>Firma</th>
  </tr>
  <tr>
-  <td>Carmen cardona</td>
+  <td>Carmen Cardona</td>
   <td>Propietaria de un negocio(Cafes especiales)</td>
   <td>Es una excelente idea, ya que nos puede facilitar el mejoramiento de nuestras ventas.</td>
   <td>Habitantes del corregimiento de San Antonio de Prado</td>
@@ -36,7 +36,7 @@
 </td>
 </tr>
  <tr>
-  <td>Carlos gomez</td>
+  <td>Carlos Gómez</td>
   <td>Administrador de un negocio(Guser computadores)</td>
   <td>Es una buena idea, ya que por medio de esta se puede incrementar el empleo a domiciliarios.</td>
   <td>Habitantes del corregimiento de San Antonio de Prado</td>
