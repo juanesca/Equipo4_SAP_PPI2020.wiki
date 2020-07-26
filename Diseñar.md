@@ -69,6 +69,9 @@
 </tr>
 </table>
 
+##Tabla de los interesados
+![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/Tabla%20de%20los%20interesados.png)
+
 ## Descripción de los interesados
 
 ### Usuarios
