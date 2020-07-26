@@ -42,7 +42,7 @@
   <td>Habitantes del corregimiento de San Antonio de Prado</td>
   <td>
 
-![](https://github.com/juanesca/Equipo4_SAP_PPI2020/commit/5e203565c792cc4fce11bdd1065897b6b547f4ec)
+![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/Carlos%20G.PNG)
 
 </td>
 </tr>
