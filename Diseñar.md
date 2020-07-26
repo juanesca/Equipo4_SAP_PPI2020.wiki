@@ -25,7 +25,7 @@
 </td>
 </tr>
  <tr>
-  <td>Luis Alberto Jaramillo</td>
+  <td>Alberto Jaramillo</td>
   <td>Propietario de un negocio(Compuprado)</td>
   <td>Es una buena manera de que nuestros clientes puedan recibir los productos sin necesidad de salir de sus casas.</td>
   <td>Habitantes del corregimiento de San Antonio de Prado</td>
