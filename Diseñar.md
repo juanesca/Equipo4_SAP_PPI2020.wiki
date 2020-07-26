@@ -53,7 +53,7 @@
   <td>Habitantes del corregimiento de San Antonio de Prado</td>
   <td>
 
-![](Foto)
+
 
 </td>
 </tr>
@@ -64,8 +64,11 @@
   <td>Habitantes del corregimiento de San Antonio de Prado</td>
   <td>
 
-![](Foto)
 
+
+</td>
+</tr>
+</table>
 
 
 
