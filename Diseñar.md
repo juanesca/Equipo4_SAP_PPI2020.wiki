@@ -20,7 +20,7 @@
   <td>Habitantes del corregimiento de San Antonio de Prado</td>
   <td>
 
-![](Foto)
+![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/Validacion%20carmen.jpg)
 
 </td>
 </tr>
