@@ -78,7 +78,7 @@
 
 
 ## Mapa de historia de usuario
-![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/Mapa_h_u.png)
-![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/Mapa_h_u_2.png)
+![]()
+
 
 
