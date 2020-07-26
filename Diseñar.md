@@ -53,7 +53,7 @@
   <td>Habitantes del corregimiento de San Antonio de Prado</td>
   <td>
 
-
+![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/jenifer%20ortiz.jpg)
 
 </td>
 </tr>
