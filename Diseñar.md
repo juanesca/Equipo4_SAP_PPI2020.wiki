@@ -70,5 +70,7 @@
 </tr>
 </table>
 
+https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/Historias-Criterios..png
+
 
 
