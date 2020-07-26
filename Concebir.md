@@ -13,12 +13,22 @@ Las pequeñas y medianas empresas han tenido problemas con la toma de pedidos a 
 ![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/Tabla%20de%20los%20interesados.png)
 
 ## Descripción de los interesados
-###Usuarios
+
+### Usuarios
+
 Nuestros usuarios tendrán el deber de registrarse en nuestra página de esta forma podrán interactuar y ser responsables con lo que desean comprar, esto comprometiendo sus datos para un óptimo servicio.
-###Administradores
+
+### Administradores
+
 Los administradores se encargan de tener la página en óptimas condiciones y encargarse de manejar cualquier error que pueda ocurrir.
-###Emprendedores
-Los emprendedores que se interesen por esta página son bien recibidos, puesto que tendrán la obligación de prestar un servicio óptimo colaborando con nosotros; para la seguridad de nuestros usuarios la página debe contar con protección contra alguna mala intención de este mismo (Hacker). La competencia es importante puesto que nos impulsará a seguir mejorando y estar en óptimas condiciones para el usuario, esto proporciona que las empresas estén a gusto con esta asociación beneficiando todas las partes en sus deberes y compromisos.
+
+### Emprendedores
+
+Los emprendedores que se interesen por esta página son bien recibidos, puesto que tendrán la obligación de prestar un servicio óptimo colaborando con nosotros; para la seguridad de nuestros usuarios la página debe contar con protección contra alguna mala intención de este mismo (Hacker).
+
+### Competencia 
+
+La competencia es importante puesto que nos impulsará a seguir mejorando y estar en óptimas condiciones para el usuario, esto proporciona que las empresas estén a gusto con esta asociación beneficiando todas las partes en sus deberes y compromisos.
 
 
 
