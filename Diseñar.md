@@ -70,7 +70,12 @@
 </tr>
 </table>
 
+## Historias de usuario y criterios de aceptación
+
 ![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/Historias-Criterios..png)
+
+## Mapa de historia de usuario
+
 ![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/Mapa_historias_usuario.png)
 
 
