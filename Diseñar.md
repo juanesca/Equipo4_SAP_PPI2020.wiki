@@ -64,7 +64,7 @@
   <td>Habitantes del corregimiento de San Antonio de Prado</td>
   <td>
 
-
+![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/luis%20c%20arango.jpg)
 
 </td>
 </tr>
