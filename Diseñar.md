@@ -4,7 +4,6 @@
 [Marvel(Mediana fidelidad)](https://marvelapp.com/prototype/8j2d1hf/screen/71495179)
 
 ## Validación 5 usuarios
-
 <table>
  <tr>
   <th>Nombre del usuario</th>
@@ -70,12 +69,12 @@
 </tr>
 </table>
 
-## Historias de usuario y criterios de aceptación
 
+## Historias de usuario y criterios de aceptación
 ![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/Historias-Criterios..png)
 
-## Mapa de historia de usuario
 
+## Mapa de historia de usuario
 ![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/Mapa_historias_usuario.png)
 
 
