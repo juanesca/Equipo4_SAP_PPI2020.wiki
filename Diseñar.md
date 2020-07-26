@@ -69,6 +69,9 @@
 </tr>
 </table>
 
+## Tabla de Visión
+![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/Tabla%20de%20Vision.png)
+
 
 ## Historias de usuario y criterios de aceptación
 ![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/Historias-Criterios..png)
