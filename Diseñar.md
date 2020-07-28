@@ -111,8 +111,7 @@ La competencia es importante puesto que nos impulsará a seguir mejorando y esta
     <th colspan="2">Criterios de aceptación</th>
   </tr>
   <tr>
-    <td>Escenario 1</td>
-    <td>Escenario 2</td>
+    <td>Escenarios</td>
   </tr>
   <tr>
     <td>
