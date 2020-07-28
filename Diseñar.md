@@ -105,7 +105,7 @@ La competencia es importante puesto que nos impulsará a seguir mejorando y esta
   <tr>
     <td colspan="2">Como un usuario nuevo en la plataforma web,
     quiero seleccionar un producto y me muestre su información
-    para ver las características de lo que voy a comprar</td>
+    para ver las características de lo que voy a comprar.</td>
   </tr>
   <tr>
     <th colspan="2">Criterios de aceptación</th>
@@ -121,6 +121,7 @@ La competencia es importante puesto que nos impulsará a seguir mejorando y esta
 
     Al presionar la imagen o el nombre del producto, el sistema pasa a mostrar la información detallada del producto seleccionado.
     </td>
+
     <td>
 
 **Selección no exitosa(Cuando la información no está actualizada)**
