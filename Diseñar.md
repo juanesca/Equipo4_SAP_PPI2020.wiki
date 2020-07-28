@@ -98,7 +98,30 @@ La competencia es importante puesto que nos impulsará a seguir mejorando y esta
 
 
 ## Historias de usuario y criterios de aceptación
-![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/Historias-Criterios..png)
+<table>
+  <tr>
+    <th colspan="2">Historia de usuario 1</th>
+  </tr>
+  <tr>
+    <td colspan="2">Como un usuario nuevo en la plataforma web,
+    quiero seleccionar un producto y me muestre su información
+    para ver las características de lo que voy a comprar</td>
+  </tr>
+  <tr>
+    <th colspan="2">Criterios de aceptación</th>
+  </tr>
+  <tr>
+    <td>Escenario 1</td>
+    <td>Escenario 2</td>
+  </tr>
+  <tr>
+    <td>Selección exitosa(Cuando la información está actualizada)<br>
+    Al presionar la imagen o el nombre del producto, el sistema pasa a mostrar la información detallada del producto seleccionado.
+    </td>
+    <td>Selección no exitosa(Cuando la información no está actualizada)<br>
+    Al presionar la imagen o nombre del producto, el sistema muestra un mensaje el cual dice no esta disponible. 
+    </td>
+</table>
 
 
 ## Mapa de historia de usuario
