@@ -98,7 +98,7 @@ La competencia es importante puesto que nos impulsará a seguir mejorando y esta
 
 
 ## Historias de usuario y criterios de aceptación
-`<table>
+<table>
   <tr>
     <th colspan="2">Historia de usuario 1</th>
   </tr>
@@ -118,19 +118,15 @@ La competencia es importante puesto que nos impulsará a seguir mejorando y esta
 
 **Selección exitosa(Cuando la información está actualizada)**
 
-    Al presionar la imagen o el nombre del producto, el sistema pasa a mostrar la información detallada del producto seleccionado.
-
-    </td>
+    Al presionar la imagen o el nombre del producto, el sistema pasa a mostrar la información detallada del producto seleccionado.</td>
 
     <td>
 
 **Selección no exitosa(Cuando la información no está actualizada)**
 
-    Al presionar la imagen o nombre del producto, el sistema muestra un mensaje el cual dice no esta disponible. 
-
-    </td>
+    Al presionar la imagen o nombre del producto, el sistema muestra un mensaje el cual dice no esta disponible.</td>
   </tr>
-</table>`
+</table>
 
 
 <table>
