@@ -1,4 +1,4 @@
-``# Recapito
+# Recapito
 
 ## Prototipo de baja fidelidad
 [Marvel](https://marvelapp.com/prototype/74j9ibb/screen/71517714)
@@ -118,7 +118,8 @@ La competencia es importante puesto que nos impulsará a seguir mejorando y esta
 
 **Selección exitosa(Cuando la información está actualizada)**
 
-    Al presionar la imagen o el nombre del producto, el sistema pasa a mostrar la información detallada del producto seleccionado.</td>
+    Al presionar la imagen o el nombre del producto, el sistema pasa a mostrar la información detallada del producto seleccionado.
+</td>
 
     <td>
 
