@@ -119,7 +119,9 @@ La competencia es importante puesto que nos impulsará a seguir mejorando y esta
 
 **Selección exitosa(Cuando la información está actualizada)**
 
-    Al presionar la imagen o el nombre del producto,  el sistema pasa a mostrar la información  detallada del producto seleccionado.
+    Al presionar la imagen o el nombre del producto, 
+    el sistema pasa a mostrar la información 
+    detallada del producto seleccionado.
 </td>
 <td>
 
