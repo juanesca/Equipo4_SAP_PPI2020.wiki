@@ -1,4 +1,4 @@
-# Recapito
+``# Recapito
 
 ## Prototipo de baja fidelidad
 [Marvel](https://marvelapp.com/prototype/74j9ibb/screen/71517714)
@@ -98,7 +98,7 @@ La competencia es importante puesto que nos impulsará a seguir mejorando y esta
 
 
 ## Historias de usuario y criterios de aceptación
-<table>
+`<table>
   <tr>
     <th colspan="2">Historia de usuario 1</th>
   </tr>
@@ -130,7 +130,7 @@ La competencia es importante puesto que nos impulsará a seguir mejorando y esta
 
     </td>
   </tr>
-</table>
+</table>`
 
 
 <table>
