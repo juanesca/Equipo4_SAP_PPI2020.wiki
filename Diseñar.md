@@ -33,7 +33,6 @@
     detallada del producto seleccionado.
 </td>
 <td>
-
 **Selección no exitosa(Cuando la información no está actualizada)**
 
     Al presionar la imagen o nombre del producto,
