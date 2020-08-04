@@ -150,13 +150,15 @@
 
     Al presionar en el icono de chat este
     no lo enviara a ninguna parte. 
-    </td>
+</td>
 <td>
 
 **Chat no exitoso(Si el chat no funciona)**
 
-    Al presionar en el icono de chat este lo llevará a dicha sección, pero esta no le dejara enviar los mensajes. 
-    </td>
+    Al presionar en el icono de chat este
+    lo llevará a dicha sección, pero esta
+    no le dejara enviar los mensajes. 
+</td>
   </tr>
 </table>
 
