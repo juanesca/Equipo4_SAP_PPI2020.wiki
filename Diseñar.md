@@ -182,8 +182,8 @@
 ** exitosa()**
 
     
-    </td>
-    <td>
+</td>
+<td>
 
 **no exitosa()**
  
