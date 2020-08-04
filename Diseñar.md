@@ -40,7 +40,9 @@
 
 **Selección no exitosa(Cuando la información no está actualizada)**
 
-    Al presionar la imagen o nombre del producto, el sistema muestra un mensaje el cual dice no esta disponible.
+    Al presionar la imagen o nombre del producto,
+    el sistema muestra un mensaje el cual dice no 
+    esta disponible.
 </td>
   </tr>
 </table>
@@ -65,14 +67,16 @@
 
 **Observación exitosa(Si la aplicación tiene variedad)**
 
-    Al presionar alguna sección desplegara la información, el sistema permitirá el acceso a las funcionalidades de la sección.
-    </td>
+    Al presionar alguna sección desplegara la información,
+    el sistema permitirá el acceso a las funcionalidades
+    de la sección.
+</td>
     <td>
 
 **Observación no exitosa(Si la aplicación no tiene variedad)**
 
     No se podrá interactuar en otras secciones porque no hay, el sistema no mostrará nada. 
-    </td>
+</td>
   </tr>
 </table>
 
