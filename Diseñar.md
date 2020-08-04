@@ -6,10 +6,6 @@
 ## Prototipo de mediana fidelidad
 [Marvel](https://marvelapp.com/prototype/8j2d1hf/screen/71495179)
 
-## Tabla de Visión
-![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/Tabla%20de%20Vision.png)
-
-
 ## Historias de usuario y criterios de aceptación
 <table>
   <tr>
@@ -75,7 +71,8 @@
 
 **Observación no exitosa(Si la aplicación no tiene variedad)**
 
-    No se podrá interactuar en otras secciones porque no hay, el sistema no mostrará nada. 
+    No se podrá interactuar en otras secciones porque no hay,
+    el sistema no mostrará nada. 
 </td>
   </tr>
 </table>
@@ -100,20 +97,26 @@
 
 **Canje exitoso(Si el sistema de cupones funciona)**
 
-    El usuario cada vez que compre algo le saldrá la opción de un icono y al presionarlo este desplegara la opción de canjear cupón y disminuir su costo en uno o varios productos.
-    </td>
+    El usuario cada vez que compre algo le saldrá
+    la opción de un icono y al presionarlo este desplegara
+    la opción de canjear cupón y disminuir su costo en uno
+    o varios productos.
+</td>
     <td>
 
 **Canje no exitoso(Si el sistema de canje no funciona)**
 
-     El usuario al hacer su compra no le saldrá el icono de de cupones y no podrá redimir los que tenga.
-    </td>
+     El usuario al hacer su compra no le saldrá el
+     icono de de cupones y no podrá redimir los que tenga.
+</td>
 <td>
 
 **Canje no exitoso(Si el sistema de canje no funciona)**
 
-     El usuario al hacer su compra le saldrá el icono de de cupones, pero este no le permitirá redimir los que tenga.
-    </td>
+     El usuario al hacer su compra le saldrá el icono
+     de de cupones, pero este no le permitirá redimir
+     los que tenga.
+</td>
   </tr>
 </table>
 
@@ -137,13 +140,16 @@
 
 **Chat exitoso(Si el chat funciona)**
 
-    El usuario tendrá un icono de chat, y al presionar este lo llevara a dicha sección y le permitirá hablar con el soporte técnico.
-    </td>
+    El usuario tendrá un icono de chat, y al presionar
+    este lo llevara a dicha sección y le permitirá
+    hablar con el soporte técnico.
+</td>
     <td>
 
 **Chat no exitoso(Si el chat no funciona)**
 
-    Al presionar en el icono de chat este no lo enviara a ninguna parte. 
+    Al presionar en el icono de chat este
+    no lo enviara a ninguna parte. 
     </td>
 <td>
 
