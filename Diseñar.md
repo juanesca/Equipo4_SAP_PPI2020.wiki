@@ -254,7 +254,7 @@
   <td></td>
   <td>
 
-![]()
+![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/WhatsApp%20Image%202020-08-11%20at%203.03.40%20PM.jpeg)
 
 </td>
 </tr>
