@@ -204,3 +204,69 @@
 
 ## Cuadro de objetos
 ![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/ooux.PNG)
+
+## Validación de usuarios
+<table>
+ <tr>
+  <th>Nombre del usuario</th>
+  <th>Cargo</th>
+  <th>¿Es clara la forma cómo el prototipo soluciona el problema?</th>
+  <th>¿Qué sugerencias tiene? ¿Es fácil de usar?</th>
+  <th>Firma</th>
+ </tr>
+ <tr>
+  <td>Emperatriz Escobar</td>
+  <td>Socia de un negocio (escoBURGUER)</td>
+  <td>Me parece claro el propósito que tienen, van al punto del problema, sin tener que involucrarse con temas externos o secundarios, quieren enfocarse en los servicios que están generando cambios como lo son la tecnología y el mundo de la gastronomía, así que me parece que ubican muy bien los problemas que la actualidad hoy nos trae en el ámbito de la economía.</td>
+  <td>La plataforma muestra un uso adecuado que permite la comprensión de la misma, además de que es fácil ubicarse dentro de ella.</td>
+  <td>
+
+![]()
+
+</td>
+</tr>
+ <tr>
+  <td>Enrique Sandoval</td>
+  <td>Administrador del negocio(CompuPrado)</td>
+  <td>Es una idea que está muy bien estructurada, ya que con ella hacemos juicio  del porque vamos a escoger vincularnos a esta plataforma, para beneficio de nuestros clientes y propio, por la contingencia.</td>
+  <td>La plataforma hasta el momento cumple con todos los aspectos necesarios para satisfacer las necesidades de nuestro negocio y clientes.</td>
+  <td>
+
+![]()
+
+</td>
+</tr>
+ <tr>
+  <td>Alejandro Guerra</td>
+  <td>Administrador del negocio(Los costes)</td>
+  <td>Me parece que ayudaría mucho en este ámbito  puesto que podría solucionar muchos de los problemas que abarcan este medio actualmente, si funciona facilitara las cosas para muchos negocios que quieren despegar en esta pandemia.</td>
+  <td>Estar al pendiente de las sugerencias de los negocios y clientes puesto que esto podría mejorar mucho sobre la solución de un aspecto externo.</td>
+  <td>
+
+![]()
+
+</td>
+</tr>
+ <tr>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td>
+
+![]()
+
+</td>
+</tr>
+ <tr>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td>
+
+![]()
+
+</td>
+</tr>
+</table>
