@@ -98,4 +98,6 @@ La competencia es importante puesto que nos impulsará a seguir mejorando y esta
 
 ![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/luis%20c%20arango.jpg)
 
-
+</td>
+</tr>
+</table>
