@@ -221,7 +221,7 @@
   <td>La plataforma muestra un uso adecuado que permite la comprensión de la misma, además de que es fácil ubicarse dentro de ella.</td>
   <td>
 
-<img src="https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/emperatrizEscobar.PNG" width="333" height="117" />
+![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/emperatrizEscobar.PNG)
 
 </td>
 </tr>
