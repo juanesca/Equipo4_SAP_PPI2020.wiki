@@ -195,5 +195,12 @@
 ## Mapa de historia de usuario
 ![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/Mapa%20de%20historias%20de%20usuario.jpg)
 
+## Flujos de tareas
+![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/flujoDeTareas_1.PNG)
+![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/flujoDeTareas_2.PNG)
+![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/flujoDeTareas_3.PNG)
+![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/flujoDeTareas_4.PNG)
+![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/flujoDeTareas_5.PNG)
 
-
+## Cuadro de objetos
+![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/ooux.PNG)
