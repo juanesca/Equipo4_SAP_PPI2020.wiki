@@ -221,7 +221,7 @@
   <td>La plataforma muestra un uso adecuado que permite la comprensión de la misma, además de que es fácil ubicarse dentro de ella.</td>
   <td>
 
-![]()
+![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/emperatrizEscobar.PNG)
 
 </td>
 </tr>
@@ -232,7 +232,7 @@
   <td>La plataforma hasta el momento cumple con todos los aspectos necesarios para satisfacer las necesidades de nuestro negocio y clientes.</td>
   <td>
 
-![]()
+![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/enriqueSandoval.PNG)
 
 </td>
 </tr>
@@ -243,7 +243,7 @@
   <td>Estar al pendiente de las sugerencias de los negocios y clientes puesto que esto podría mejorar mucho sobre la solución de un aspecto externo.</td>
   <td>
 
-![]()
+![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/alejandroGuerra.PNG)
 
 </td>
 </tr>
