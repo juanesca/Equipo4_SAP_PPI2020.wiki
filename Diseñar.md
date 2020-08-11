@@ -248,11 +248,17 @@
 </td>
 </tr>
  <tr>
-  <td></td>
-  <td></td>
-  <td></td>
-  <td></td>
   <td>
+
+
+
+</td>
+  <td>José Hernández</td>
+  <td>Socio del negocio(Mandingas)</td>
+  <td>Quedó claro cómo funciona la plataforma, es muy ordenada y ofrece lo exacto para un domicilio, cumple con las expectativas a mi parecer para una empresa y también para el cliente.</td>
+  <td>La única sugerencia que tengo es que pueda actualizar los productos y precios al menos día por medio, y la verdad la aplicación es bastante fácil de usar.</td>
+<td>
+
 
 ![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/WhatsApp%20Image%202020-08-11%20at%203.03.40%20PM.jpeg)
 
