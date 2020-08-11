@@ -248,11 +248,7 @@
 </td>
 </tr>
  <tr>
-  <td>
-
-
-
-</td>
+  
   <td>José Hernández</td>
   <td>Socio del negocio(Mandingas)</td>
   <td>Quedó claro cómo funciona la plataforma, es muy ordenada y ofrece lo exacto para un domicilio, cumple con las expectativas a mi parecer para una empresa y también para el cliente.</td>
