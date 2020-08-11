@@ -232,7 +232,7 @@
   <td>La plataforma hasta el momento cumple con todos los aspectos necesarios para satisfacer las necesidades de nuestro negocio y clientes.</td>
   <td>
 
-![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/enriqueSandoval.PNG)
+![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/WhatsApp%20Image%202020-08-11%20at%203.21.01%20PM.jpeg)
 
 </td>
 </tr>
