@@ -243,7 +243,7 @@
   <td>Estar al pendiente de las sugerencias de los negocios y clientes puesto que esto podría mejorar mucho sobre la solución de un aspecto externo.</td>
   <td>
 
-![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/alejandroGuerra.PNG)
+![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/WhatsApp%20Image%202020-08-11%20at%209.55.00%20AM.jpeg)
 
 </td>
 </tr>
