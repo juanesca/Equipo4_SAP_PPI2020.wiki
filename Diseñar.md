@@ -203,7 +203,7 @@
 ![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/flujoDeTareas_5.PNG)
 
 ## Cuadro de objetos
-![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/ooux.PNG)
+![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/Cuadro%20de%20obj.png)
 
 ## Validación de usuarios
 <table>
