@@ -261,13 +261,13 @@
 </td>
 </tr>
  <tr>
-  <td></td>
-  <td></td>
-  <td></td>
-  <td></td>
+  <td>Daniela Rivas</td>
+  <td>Administradora del negocio(nieto chips) </td>
+  <td>Está clara la forma en que piensan adaptar esta página y tienen mi voto de confianza puesto que vendría de gran ayuda, mejorando así la situación con un mejor manejo del tiempo para los clientes.</td>
+  <td>La sugerencia es que no dejen olvidar las críticas de los negocios o clientes puesto que estos beneficiarán a la página para mejorar y crecer de una forma muy buena.</td>
   <td>
 
-![]()
+![https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/WhatsApp%20Image%202020-08-17%20at%203.56.20%20PM.jpeg]()
 
 </td>
 </tr>
