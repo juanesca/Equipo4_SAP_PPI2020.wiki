@@ -267,7 +267,7 @@
   <td>La sugerencia es que no dejen olvidar las críticas de los negocios o clientes puesto que estos beneficiarán a la página para mejorar y crecer de una forma muy buena.</td>
   <td>
 
-![https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/WhatsApp%20Image%202020-08-17%20at%203.56.20%20PM.jpeg]()
+![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/WhatsApp%20Image%202020-08-17%20at%203.56.20%20PM.jpeg)
 
 </td>
 </tr>
