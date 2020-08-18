@@ -179,14 +179,18 @@
   <tr>
     <td>
 
-**exitosa()**
+**Información exitosa(La plataforma dio los datos requeridos)**
 
-    
+    El usuario al terminar el proceso de compra
+    se le mostrará los datos de la persona encargada
+    en llevar su domicilio.
 </td>
 <td>
 
-**no exitosa()**
+**Información no exitosa(La plataforma no dio los datos requeridos)**
  
+    El usuario al terminar el proceso de compra
+    no le aparecerá nada.
 </td>
   </tr>
 </table>
