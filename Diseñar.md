@@ -6,6 +6,10 @@
 ## Prototipo de mediana fidelidad
 [Marvel](https://marvelapp.com/prototype/8j2d1hf/screen/71495179)
 
+## Prototipo de alta fidelidad
+[Figma](https://www.figma.com/proto/lUXhcBzjh1R5If2TM7TzbS/RECAPITO?scaling=min-zoom&node-id=80%3A1)
+
+
 ## Historias de usuario y criterios de aceptación
 <table>
   <tr>
