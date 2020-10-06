@@ -204,14 +204,14 @@
 ![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/Mapa%20de%20historias%20de%20usuario.jpg)
 
 ## Flujos de tareas
-![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/flujoDeTareas_1.PNG)
-![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/flujoDeTareas_2.PNG)
-![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/flujoDeTareas_3.PNG)
-![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/flujoDeTareas_4.PNG)
-![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/flujoDeTareas_5.PNG)
+![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/Wiki_Images/flujoDeTareas_1.PNG)
+![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/Wiki_Images/flujoDeTareas_2.PNG)
+![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/Wiki_Images/flujoDeTareas_3.PNG)
+![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/Wiki_Images/flujoDeTareas_4.PNG)
+![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/Wiki_Images/flujoDeTareas_5.PNG)
 
 ## Cuadro de objetos
-![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/Cuadro%20de%20obj-.png)
+![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/Wiki_Images/Cuadro%20de%20obj-.png)
 
 ## Validación de usuarios
 <table>
@@ -229,7 +229,7 @@
   <td>La plataforma muestra un uso adecuado que permite la comprensión de la misma, además de que es fácil ubicarse dentro de ella.</td>
   <td>
 
-![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/Emperatriz%20E.jpg)
+![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/Wiki_Images/Emperatriz%20E.jpg)
 
 </td>
 </tr>
@@ -240,7 +240,7 @@
   <td>La plataforma hasta el momento cumple con todos los aspectos necesarios para satisfacer las necesidades de nuestro negocio y clientes.</td>
   <td>
 
-![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/WhatsApp%20Image%202020-08-11%20at%203.21.01%20PM.jpeg)
+![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/Wiki_Images/WhatsApp%20Image%202020-08-11%20at%203.21.01%20PM.jpeg)
 
 </td>
 </tr>
@@ -251,7 +251,7 @@
   <td>Estar al pendiente de las sugerencias de los negocios y clientes puesto que esto podría mejorar mucho sobre la solución de un aspecto externo.</td>
   <td>
 
-![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/WhatsApp%20Image%202020-08-11%20at%209.55.00%20AM.jpeg)
+![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/Wiki_Images/WhatsApp%20Image%202020-08-11%20at%209.55.00%20AM.jpeg)
 
 </td>
 </tr>
@@ -264,7 +264,7 @@
 <td>
 
 
-![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/WhatsApp%20Image%202020-08-11%20at%203.03.40%20PM.jpeg)
+![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/Wiki_Images/WhatsApp%20Image%202020-08-11%20at%203.03.40%20PM.jpeg)
 
 </td>
 </tr>
@@ -275,7 +275,7 @@
   <td>La sugerencia es que no dejen olvidar las críticas de los negocios o clientes puesto que estos beneficiarán a la página para mejorar y crecer de una forma muy buena.</td>
   <td>
 
-![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/WhatsApp%20Image%202020-08-17%20at%203.56.20%20PM.jpeg)
+![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/Wiki_Images/WhatsApp%20Image%202020-08-17%20at%203.56.20%20PM.jpeg)
 
 </td>
 </tr>
