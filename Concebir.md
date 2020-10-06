@@ -8,9 +8,9 @@ Las pequeñas y medianas empresas han tenido problemas con la toma de pedidos a 
 
 ## Identificación de los Interesados
 ### Diagrama de Interesados
-![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/Diagrama%20interesados.png)
+![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/Wiki_Images/Diagrama%20interesados.png)
 ### Tabla de Interesados
-![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/Tabla%20de%20los%20interesados.png)
+![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/Wiki_Images/Tabla%20de%20los%20interesados.png)
 
 ## Descripción de los interesados
 
@@ -33,7 +33,7 @@ La competencia es importante puesto que nos impulsará a seguir mejorando y esta
 
 
 ## Tabla de Visión
-![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/Tabla%20de%20Vision.png)
+![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/Wiki_Images/Tabla%20de%20Vision.png)
 
 ## Validación de Usuarios
 
@@ -52,7 +52,7 @@ La competencia es importante puesto que nos impulsará a seguir mejorando y esta
   <td>Habitantes del corregimiento de San Antonio de Prado</td>
   <td>
 
-![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/Sandra%20lopez.jpg)
+![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/Wiki_Images/Sandra%20lopez.jpg)
 
 </td>
 </tr>
@@ -63,7 +63,7 @@ La competencia es importante puesto que nos impulsará a seguir mejorando y esta
   <td>Habitantes del corregimiento de San Antonio de Prado</td>
   <td>
 
-![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/liliana%20betancur.jpg)
+![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/Wiki_Images/liliana%20betancur.jpg)
 
 </td>
 </tr>
@@ -74,7 +74,7 @@ La competencia es importante puesto que nos impulsará a seguir mejorando y esta
   <td>Habitantes del corregimiento de San Antonio de Prado</td>
   <td>
 
-![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/juan%20atehortua.jpg)
+![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/Wiki_Images/juan%20atehortua.jpg)
 
 </td>
 </tr>
@@ -85,7 +85,7 @@ La competencia es importante puesto que nos impulsará a seguir mejorando y esta
   <td>Habitantes del corregimiento de San Antonio de Prado</td>
   <td>
 
-![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/jenifer%20ortiz.jpg)
+![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/Wiki_Images/jenifer%20ortiz.jpg)
 
 </td>
 </tr>
@@ -96,7 +96,7 @@ La competencia es importante puesto que nos impulsará a seguir mejorando y esta
   <td>Habitantes del corregimiento de San Antonio de Prado</td>
   <td>
 
-![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/luis%20c%20arango.jpg)
+![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/Wiki_Images/luis%20c%20arango.jpg)
 
 </td>
 </tr>
