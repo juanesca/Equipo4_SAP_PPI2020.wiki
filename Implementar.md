@@ -107,11 +107,13 @@ Facebook.</td>
 </td>
 <td>
 {
+
 “button”:
 <br/>
 “text”: string,
 <br/>
 "submit":
+
 }
 
 
@@ -144,7 +146,10 @@ Facebook.</td>
 <td>
 
 {
+
+"search":
 <br/>
+"navbar-toggler-icon":
 
 }
 
@@ -250,6 +255,8 @@ Facebook.</td>
 
 {
 
+“button”:
+
 }
 
 
@@ -287,7 +294,11 @@ Facebook.</td>
 <td>
 
 {
- 
+
+“text”: string
+<br/>
+“button”: 
+
 }
 
 
@@ -321,7 +332,9 @@ Facebook.</td>
 <td>
 
 {
-  
+
+ "submit":
+
 }
 
 
