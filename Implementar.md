@@ -62,7 +62,7 @@ Facebook.</td>
 {
 
 &quot;email&quot; : string,
-</br>
+<br/>
 &quot;password&quot; : string
 
 }
@@ -71,9 +71,9 @@ Facebook.</td>
 <td>
 {
     "auth": boolean,
-</br>
+<br/>
     "status": string,
-</br>
+<br/>
     "token": string
 }
 
@@ -161,6 +161,7 @@ Facebook.</td>
 </td>
 <td>
     /TiendaC
+<br/>
 /TiendaT
 
 </td>
@@ -191,6 +192,7 @@ Facebook.</td>
 </td>
 <td>
     /tiendatecnologia
+<br/>
 /TiendaComidas
 
 </td>
@@ -228,6 +230,7 @@ Facebook.</td>
 </td>
 <td>
     /DatosProducto
+<br/>
 /Pedidot
 
 </td>
@@ -265,6 +268,7 @@ Facebook.</td>
 </td>
 <td>
     /Primercuad
+<br/>
 /
 
 </td>
