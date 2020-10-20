@@ -120,3 +120,282 @@ Facebook.</td>
   </tr>
 </table>
 
+<table>
+  <tr>
+    <th colspan="4">Nombre: Bienvenida</th>
+  </tr>
+  <tr>
+    <td colspan="4">Objetivo: el usuario ingresa usuario y crea una contraseña para poder autenticarse y
+acceder a las funcionalidades de la aplicación, o puede registrase con Google o con
+Facebook.</td>
+  </tr>
+  <tr>
+    <td>Método</td>
+    <td>Url</td>
+    <td>Parámetros</td>
+    <td>Datos</td>
+  </tr>
+  <tr>
+    <td>
+   POST
+</td>
+<td>
+    /Login
+</td>
+<td>
+
+{
+
+&quot;email&quot; : string,
+&quot;password&quot; : string
+“submit”:
+“onClick”:
+“history”:
+“props”:
+}
+
+</td>
+<td>
+</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <th colspan="4">Nombre: Bienvenida</th>
+  </tr>
+  <tr>
+    <td colspan="4">Objetivo: el usuario ingresa usuario y crea una contraseña para poder autenticarse y
+acceder a las funcionalidades de la aplicación, o puede registrase con Google o con
+Facebook.</td>
+  </tr>
+  <tr>
+    <td>Método</td>
+    <td>Url</td>
+    <td>Parámetros</td>
+    <td>Datos</td>
+  </tr>
+  <tr>
+    <td>
+   POST
+</td>
+<td>
+    /Login
+</td>
+<td>
+
+{
+
+&quot;email&quot; : string,
+&quot;password&quot; : string
+“submit”:
+“onClick”:
+“history”:
+“props”:
+}
+
+</td>
+<td>
+</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <th colspan="4">Nombre: Bienvenida</th>
+  </tr>
+  <tr>
+    <td colspan="4">Objetivo: el usuario ingresa usuario y crea una contraseña para poder autenticarse y
+acceder a las funcionalidades de la aplicación, o puede registrase con Google o con
+Facebook.</td>
+  </tr>
+  <tr>
+    <td>Método</td>
+    <td>Url</td>
+    <td>Parámetros</td>
+    <td>Datos</td>
+  </tr>
+  <tr>
+    <td>
+   POST
+</td>
+<td>
+    /Login
+</td>
+<td>
+
+{
+
+&quot;email&quot; : string,
+&quot;password&quot; : string
+“submit”:
+“onClick”:
+“history”:
+“props”:
+}
+
+</td>
+<td>
+</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <th colspan="4">Nombre: Bienvenida</th>
+  </tr>
+  <tr>
+    <td colspan="4">Objetivo: el usuario ingresa usuario y crea una contraseña para poder autenticarse y
+acceder a las funcionalidades de la aplicación, o puede registrase con Google o con
+Facebook.</td>
+  </tr>
+  <tr>
+    <td>Método</td>
+    <td>Url</td>
+    <td>Parámetros</td>
+    <td>Datos</td>
+  </tr>
+  <tr>
+    <td>
+   POST
+</td>
+<td>
+    /Login
+</td>
+<td>
+
+{
+
+&quot;email&quot; : string,
+&quot;password&quot; : string
+“submit”:
+“onClick”:
+“history”:
+“props”:
+}
+
+</td>
+<td>
+</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <th colspan="4">Nombre: Bienvenida</th>
+  </tr>
+  <tr>
+    <td colspan="4">Objetivo: el usuario ingresa usuario y crea una contraseña para poder autenticarse y
+acceder a las funcionalidades de la aplicación, o puede registrase con Google o con
+Facebook.</td>
+  </tr>
+  <tr>
+    <td>Método</td>
+    <td>Url</td>
+    <td>Parámetros</td>
+    <td>Datos</td>
+  </tr>
+  <tr>
+    <td>
+   POST
+</td>
+<td>
+    /Login
+</td>
+<td>
+
+{
+
+&quot;email&quot; : string,
+&quot;password&quot; : string
+“submit”:
+“onClick”:
+“history”:
+“props”:
+}
+
+</td>
+<td>
+</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <th colspan="4">Nombre: Bienvenida</th>
+  </tr>
+  <tr>
+    <td colspan="4">Objetivo: el usuario ingresa usuario y crea una contraseña para poder autenticarse y
+acceder a las funcionalidades de la aplicación, o puede registrase con Google o con
+Facebook.</td>
+  </tr>
+  <tr>
+    <td>Método</td>
+    <td>Url</td>
+    <td>Parámetros</td>
+    <td>Datos</td>
+  </tr>
+  <tr>
+    <td>
+   POST
+</td>
+<td>
+    /Login
+</td>
+<td>
+
+{
+
+&quot;email&quot; : string,
+&quot;password&quot; : string
+“submit”:
+“onClick”:
+“history”:
+“props”:
+}
+
+</td>
+<td>
+</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <th colspan="4">Nombre: Bienvenida</th>
+  </tr>
+  <tr>
+    <td colspan="4">Objetivo: el usuario ingresa usuario y crea una contraseña para poder autenticarse y
+acceder a las funcionalidades de la aplicación, o puede registrase con Google o con
+Facebook.</td>
+  </tr>
+  <tr>
+    <td>Método</td>
+    <td>Url</td>
+    <td>Parámetros</td>
+    <td>Datos</td>
+  </tr>
+  <tr>
+    <td>
+   POST
+</td>
+<td>
+    /Login
+</td>
+<td>
+
+{
+
+&quot;email&quot; : string,
+&quot;password&quot; : string
+“submit”:
+“onClick”:
+“history”:
+“props”:
+}
+
+</td>
+<td>
+</td>
+  </tr>
+</table>
