@@ -10,16 +10,17 @@
     <th colspan="2">Nombre: Inicio</th>
   </tr>
   <tr>
-    <td colspan="2">Como un usuario nuevo en la plataforma web,
-    quiero seleccionar un producto y me muestre su información
-    para ver las características de lo que voy a comprar.</td>
+    <td colspan="2">Objetivo: un usuario se encontrara con la primera pantalla, la cual contiene el título y el
+logo del proyecto, y podrá acceder a visualizar nuestras tiendas.</td>
   </tr>
   <tr>
     <th colspan="2">Criterios de aceptación</th>
   </tr>
   <tr>
-    <td>Escenario 1</td>
-    <td>Escenario 2</td>
+    <td>Método</td>
+    <td>Url</td>
+<td>Parámetros</td>
+    <td>Datos</td>
   </tr>
   <tr>
     <td>
