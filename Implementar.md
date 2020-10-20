@@ -28,12 +28,7 @@ logo del proyecto, y podrá acceder a visualizar nuestras tiendas.</td>
 </td>
 <td>
 {
-“onClick”:
-“history”:
-“props”:
-“src”:
-“alt”:
-“className”:
+“body”:
 }
 </td>
 <td>
@@ -67,15 +62,21 @@ Facebook.</td>
 {
 
 &quot;email&quot; : string,
+</br>
 &quot;password&quot; : string
-“submit”:
-“onClick”:
-“history”:
-“props”:
+
 }
 
 </td>
 <td>
+{
+    "auth": boolean,
+</br>
+    "status": string,
+</br>
+    "token": string
+}
+
 </td>
   </tr>
 </table>
@@ -101,18 +102,6 @@ Facebook.</td>
     /Perfil
 </td>
 <td>
-
-{
-
-“onClick”:
-“history”:
-“props”:
-“src”:
- “className”:
-“elementId”:
-“e”:
-
-}
 
 </td>
 <td>
@@ -144,13 +133,6 @@ Facebook.</td>
 
 {
 
-“onClick”:
-“history”:
-“props”:
-“src”:
-“elementId”:
-“e”:
-“className”:
 
 }
 
@@ -184,16 +166,6 @@ Facebook.</td>
 </td>
 <td>
 
-{
-
-“onClick”:
-“history”:
-“props”:
-“src”:
-
-
-}
-
 </td>
 <td>
 </td>
@@ -225,13 +197,7 @@ Facebook.</td>
 <td>
 
 {
-“onClick”:
-“history”:
-“props”:
-“src”: 
-“text”:
-“button”:
-“href”:
+
 }
 
 
@@ -268,10 +234,7 @@ Facebook.</td>
 <td>
 
 {
-“onClick”:
-“history”:
-“props”:
-“button”:
+
 }
 
 
@@ -308,13 +271,7 @@ Facebook.</td>
 <td>
 
 {
-   “onClick”:
-“history”:
-“props”:
-“src”:
-“alt”:
-“text”:
-“button”:
+ 
 }
 
 
@@ -348,10 +305,7 @@ Facebook.</td>
 <td>
 
 {
-   “onClick”:
-“history”:
-“props”:
-“submit”:
+  
 }
 
 
