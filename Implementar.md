@@ -70,11 +70,13 @@ Facebook.</td>
 </td>
 <td>
 {
+
     "auth": boolean,
 <br/>
     "status": string,
 <br/>
     "token": string
+
 }
 
 </td>
