@@ -3,10 +3,11 @@
 
 ## Diagrama de modelo relacional
 ![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/Wiki_Images/Punto%233%20BD%20RECAPITO.jpg)
+## Servicios backend
 
 <table>
   <tr>
-    <th colspan="2">Historia de usuario 1</th>
+    <th colspan="2">Nombre: Inicio</th>
   </tr>
   <tr>
     <td colspan="2">Como un usuario nuevo en la plataforma web,
