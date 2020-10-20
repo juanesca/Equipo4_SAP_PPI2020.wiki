@@ -28,7 +28,9 @@ logo del proyecto, y podrá acceder a visualizar nuestras tiendas.</td>
 </td>
 <td>
 {
+
 “body”:
+
 }
 </td>
 <td>
@@ -71,11 +73,11 @@ Facebook.</td>
 <td>
 {
 
-    "auth": boolean,
+ "auth": boolean,
 <br/>
-    "status": string,
+ "status": string,
 <br/>
-    "token": string
+ "token": string
 
 }
 
