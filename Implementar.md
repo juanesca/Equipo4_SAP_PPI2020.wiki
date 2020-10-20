@@ -42,11 +42,12 @@ logo del proyecto, y podrá acceder a visualizar nuestras tiendas.</td>
 </table>
 <table>
   <tr>
-    <th colspan="4">Nombre: Inicio</th>
+    <th colspan="4">Nombre: Bienvenida</th>
   </tr>
   <tr>
-    <td colspan="4">Objetivo: un usuario se encontrara con la primera pantalla, la cual contiene el título y el
-logo del proyecto, y podrá acceder a visualizar nuestras tiendas.</td>
+    <td colspan="4">Objetivo: el usuario ingresa usuario y crea una contraseña para poder autenticarse y
+acceder a las funcionalidades de la aplicación, o puede registrase con Google o con
+Facebook.</td>
   </tr>
   <tr>
     <td>Método</td>
@@ -56,19 +57,22 @@ logo del proyecto, y podrá acceder a visualizar nuestras tiendas.</td>
   </tr>
   <tr>
     <td>
-   GET
+   POST
 </td>
 <td>
-    /Inicio
+    /Login
 </td>
 <td>
 {
+{
+
+&quot;email&quot; : string,
+&quot;password&quot; : string
+“submit”:
 “onClick”:
 “history”:
 “props”:
-“src”:
-“alt”:
-“className”:
+}
 }
 </td>
 <td>
