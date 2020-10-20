@@ -106,6 +106,14 @@ Facebook.</td>
     /Perfil
 </td>
 <td>
+{
+“button”:
+<br/>
+“text”: string,
+<br/>
+"submit":
+}
+
 
 </td>
 <td>
@@ -136,7 +144,7 @@ Facebook.</td>
 <td>
 
 {
-
+<br/>
 
 }
 
