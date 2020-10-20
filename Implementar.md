@@ -3,3 +3,42 @@
 
 ## Diagrama de modelo relacional
 ![](https://github.com/juanesca/Equipo4_SAP_PPI2020/blob/master/Wiki_Images/Punto%233%20BD%20RECAPITO.jpg)
+
+<table>
+  <tr>
+    <th colspan="2">Historia de usuario 1</th>
+  </tr>
+  <tr>
+    <td colspan="2">Como un usuario nuevo en la plataforma web,
+    quiero seleccionar un producto y me muestre su información
+    para ver las características de lo que voy a comprar.</td>
+  </tr>
+  <tr>
+    <th colspan="2">Criterios de aceptación</th>
+  </tr>
+  <tr>
+    <td>Escenario 1</td>
+    <td>Escenario 2</td>
+  </tr>
+  <tr>
+    <td>
+
+**Selección exitosa(Cuando la información está actualizada)**
+
+    Al presionar la imagen o el nombre del producto, 
+    el sistema pasa a mostrar la información 
+    detallada del producto seleccionado.
+</td>
+<td>
+
+**Selección no exitosa(Cuando la información no está actualizada)**
+
+    Al presionar la imagen o nombre del producto,
+    el sistema muestra un mensaje el cual dice no 
+    esta disponible.
+</td>
+  </tr>
+</table>
+
+
+ 
