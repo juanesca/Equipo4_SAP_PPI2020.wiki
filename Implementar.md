@@ -14,30 +14,29 @@
 logo del proyecto, y podrá acceder a visualizar nuestras tiendas.</td>
   </tr>
   <tr>
-    <th colspan="2">Criterios de aceptación</th>
-  </tr>
-  <tr>
     <td>Método</td>
     <td>Url</td>
-<td>Parámetros</td>
+    <td>Parámetros</td>
     <td>Datos</td>
   </tr>
   <tr>
     <td>
-
-**Selección exitosa(Cuando la información está actualizada)**
-
-    Al presionar la imagen o el nombre del producto, 
-    el sistema pasa a mostrar la información 
-    detallada del producto seleccionado.
+   GET
 </td>
 <td>
-
-**Selección no exitosa(Cuando la información no está actualizada)**
-
-    Al presionar la imagen o nombre del producto,
-    el sistema muestra un mensaje el cual dice no 
-    esta disponible.
+    /Inicio
+</td>
+<td>
+{
+“onClick”:
+“history”:
+“props”:
+“src”:
+“alt”:
+“className”:
+}
+</td>
+<td>
 </td>
   </tr>
 </table>
