@@ -166,9 +166,9 @@ Facebook.</td>
 
 </td>
 <td>
-"array: TiendaT"
+"array": TiendaT,
 <br/>
-"array: TiendaC"
+"array": TiendaC,
 </td>
   </tr>
 </table>
