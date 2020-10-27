@@ -165,9 +165,11 @@ Facebook.</td>
 </td>
 <td>
 {
+
 "array": TiendaT,
 <br/>
 "array": TiendaC
+
 }
 </td>
   </tr>
@@ -197,13 +199,6 @@ Facebook.</td>
 
 </td>
 <td>
-
-{
-
-}
-
-
-
 
 </td>
 <td>
@@ -278,11 +273,13 @@ Facebook.</td>
 </td>
 <td>
 {
+
 "name": Nombre,
 <br/>
 "direction": Dirección,
 <br/>
 "phone": Teléfono
+
 }
 </td>
   </tr>
