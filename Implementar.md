@@ -292,39 +292,3 @@ Facebook.</td>
   </tr>
 </table>
 
-<table>
-  <tr>
-    <th colspan="4">Nombre: Compra</th>
-  </tr>
-  <tr>
-    <td colspan="4">Objetivo: el usuario registrado podrá darse cuenta de que su compra fue realizada con éxito.</td>
-  </tr>
-  <tr>
-    <td>Método</td>
-    <td>Url</td>
-    <td>Parámetros</td>
-    <td>Datos</td>
-  </tr>
-  <tr>
-    <td>
-  GET
-</td>
-<td>
-    /FnCompra
-</td>
-<td>
-
-{
-
- "submit":
-
-}
-
-
-
-
-</td>
-<td>
-</td>
-  </tr>
-</table>
