@@ -7,7 +7,7 @@
 
 <table>
   <tr>
-    <th colspan="4">Nombre: Bienvenida</th>
+    <th colspan="4">Nombre: Login</th>
   </tr>
   <tr>
     <td colspan="4">Objetivo: el usuario ingresa usuario y crea una contraseña para poder autenticarse y
