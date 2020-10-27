@@ -145,15 +145,18 @@ Facebook.</td>
  GET
 </td>
 <td>
-    /TiendaC
+    /Tiendas
 <br/>
-/TiendaT
+
 
 </td>
 <td>
 
 </td>
 <td>
+"array: TiendaT"
+<br/>
+"array: TiendaC"
 </td>
   </tr>
 </table>
