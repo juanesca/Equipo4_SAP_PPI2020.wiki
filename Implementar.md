@@ -7,38 +7,6 @@
 
 <table>
   <tr>
-    <th colspan="4">Nombre: Inicio</th>
-  </tr>
-  <tr>
-    <td colspan="4">Objetivo: un usuario se encontrara con la primera pantalla, la cual contiene el título y el
-logo del proyecto, y podrá acceder a visualizar nuestras tiendas.</td>
-  </tr>
-  <tr>
-    <td>Método</td>
-    <td>Url</td>
-    <td>Parámetros</td>
-    <td>Datos</td>
-  </tr>
-  <tr>
-    <td>
-   GET
-</td>
-<td>
-    /Inicio
-</td>
-<td>
-{
-
-“body”:
-
-}
-</td>
-<td>
-</td>
-  </tr>
-</table>
-<table>
-  <tr>
     <th colspan="4">Nombre: Bienvenida</th>
   </tr>
   <tr>
