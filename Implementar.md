@@ -76,11 +76,23 @@ Facebook.</td>
 <td>
 {
 
-“button”:
+“dirección”:
 <br/>
-“text”: string,
+“teléfono”:
 <br/>
-"submit":
+"favoritos":
+<br/>
+"recibos de compra":
+<br/>
+"más comprados":
+<br/>
+"editar foto de perfil":
+<br/>
+"cupones":
+
+
+
+
 
 }
 
