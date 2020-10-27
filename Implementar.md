@@ -127,9 +127,7 @@ Facebook.</td>
 
 {
 
-"search":
-<br/>
-"navbar-toggler-icon":
+"id": 
 
 }
 
@@ -236,15 +234,6 @@ Facebook.</td>
 </td>
 <td>
 
-{
-
-“button”:
-
-}
-
-
-
-
 </td>
 <td>
 </td>
@@ -279,8 +268,6 @@ Facebook.</td>
 {
 
 “text”: string
-<br/>
-“button”: 
 
 }
 
@@ -288,6 +275,11 @@ Facebook.</td>
 
 </td>
 <td>
+"name": Nombre,
+<br/>
+"direction": Dirección,
+<br/>
+"phone": Teléfono,
 </td>
   </tr>
 </table>
