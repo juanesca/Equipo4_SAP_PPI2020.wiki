@@ -193,10 +193,7 @@ Facebook.</td>
    POST
 </td>
 <td>
-    /tiendatecnologia
-<br/>
-/TiendaComidas
-
+  /Productos/tiendatecnologia/TiendaComidas
 </td>
 <td>
 
@@ -224,9 +221,7 @@ Facebook.</td>
    POST
 </td>
 <td>
-    /DatosProducto
-<br/>
-/Pedidot
+   /Caracteristicas/DatosProducto/Pedidot
 
 </td>
 <td>
@@ -255,9 +250,7 @@ Facebook.</td>
    POST
 </td>
 <td>
-    /Primercuad
-<br/>
-/
+    /pedido/Primercuad/
 
 </td>
 <td>
