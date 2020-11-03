@@ -86,7 +86,7 @@ Facebook.</td>
 <br/>
 "más comprados":
 <br/>
-"editar foto de perfil":
+"foto de perfil":
 <br/>
 "cupones":
 
